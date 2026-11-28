@@ -1,0 +1,21 @@
+{
+  "geode": "4.6.0",
+  "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+  "id": "yourname.morelists",
+  "name": "More Lists",
+  "version": "v1.0.0",
+  "developer": "YourName",
+  "description": "Adds 15 extra demonlist-style lists (Challenge, Platformer, Non-Circle and more). Works alongside Global List Integration.",
+  "tags": ["interface", "online"],
+  "dependencies": [
+    { "id": "xboctatuk.globallistpositions", "version": ">=3.0.0", "importance": "suggested" }
+  ],
+  "settings": {
+    "data-url": {
+      "type": "string",
+      "name": "Lists data URL",
+      "description": "Base URL returning JSON: {\"levels\":[id,id,...]} at <url>/<list-key>.json",
+      "default": "https://example.com/morelists"
+    }
+  }
+}
